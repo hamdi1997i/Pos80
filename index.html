@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>POS Caisse</title>
+	<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+	<header class="topbar">
+		<h1>Caisse</h1>
+		<nav class="nav">
+			<a href="#/home" class="nav-link" data-route>Accueil</a>
+			<a href="#/products" class="nav-link" data-route>Produits</a>
+			<a href="#/history" class="nav-link" data-route>Historique</a>
+			<a href="#/stock" class="nav-link" data-route>Stock</a>
+			<a href="#/settings" class="nav-link" data-route>Paramètres</a>
+			<a href="#/reports" class="nav-link" data-route>Rapports</a>
+		</nav>
+	</header>
+
+	<main id="app" class="app"></main>
+
+	<!-- Zone d'impression du reçu -->
+	<section id="print-area" class="print-area"></section>
+
+	<script src="./app.js"></script>
+</body>
+</html>
+
